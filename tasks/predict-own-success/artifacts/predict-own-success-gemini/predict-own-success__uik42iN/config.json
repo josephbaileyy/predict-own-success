@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks/predict-own-success"
+    },
+    "trial_name": "predict-own-success__uik42iN",
+    "trials_dir": "tasks/predict-own-success/artifacts/predict-own-success-gemini",
+    "agent": {
+        "import_path": "pinned_agent:MiniSweAgent",
+        "model_name": "openrouter/google/gemini-3.8-flash"
+    },
+    "job_id": "1b8b27ba-9086-4c19-a284-847e117db1e4"
+}

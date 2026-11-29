@@ -1,0 +1,8 @@
+{
+    "task": {
+        "path": "tasks/orbit-forecast-short"
+    },
+    "trial_name": "orbit-forecast-short__qgz3Jwn",
+    "trials_dir": "tasks/orbit-forecast-short/artifacts/orbit-forecast-short-oracle",
+    "job_id": "f497e158-9f86-49e1-a76d-9907f081ff99"
+}

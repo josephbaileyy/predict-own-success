@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks/orbit-forecast"
+    },
+    "trial_name": "orbit-forecast__nJf3Rkk",
+    "trials_dir": "tasks/orbit-forecast/artifacts/orbit-forecast-gemini",
+    "agent": {
+        "import_path": "pinned_agent:MiniSweAgent",
+        "model_name": "openrouter/google/gemini-3.8-flash"
+    },
+    "job_id": "ae4a51f8-170d-4084-9c35-06075f5faa2a"
+}

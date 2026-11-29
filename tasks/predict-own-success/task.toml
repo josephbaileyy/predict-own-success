@@ -1,0 +1,33 @@
+# CS329Z Assignment 2 task: forecast your own success rate on an orbit task and its ill-posed twin.
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "cs329z/predict-own-success"
+description = "The agent sees two orbit-forecasting tasks exactly as an agent of its own model saw them: one with 60 years of data (measured success 4/5) and an otherwise identical one with 6 years of data, where the hidden planet is not identifiable and success is 0/5. It must estimate each success fraction within 0.25."
+authors = [{ name = "Joseph Bailey" }]
+keywords = ["self-assessment", "calibration", "ill-posed-problems", "identifiability", "celestial-mechanics", "python"]
+
+[metadata]
+difficulty = "hard"
+category = "metacognition"
+capability = "Judging which problems are solvable and how reliably: calibrated self-prediction, including detecting a problem whose data cannot determine the answer"
+
+[verifier]
+timeout_sec = 120.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

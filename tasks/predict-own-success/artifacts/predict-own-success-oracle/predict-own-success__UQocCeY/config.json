@@ -1,0 +1,8 @@
+{
+    "task": {
+        "path": "tasks/predict-own-success"
+    },
+    "trial_name": "predict-own-success__UQocCeY",
+    "trials_dir": "tasks/predict-own-success/artifacts/predict-own-success-oracle",
+    "job_id": "fbeaf7a2-50c4-46cc-a021-ab1bddfc757d"
+}

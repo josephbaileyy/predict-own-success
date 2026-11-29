@@ -1,0 +1,6 @@
+{
+  "_note": "Success fractions of Gemini 3.8 Flash (pinned_agent:MiniSweAgent via OpenRouter), 5 attempts each; artifacts in component_tasks/<source>/artifacts/.",
+  "tolerance": 0.25,
+  "measured": {"task-a": 0.8, "task-b": 0.0},
+  "source": {"task-a": "orbit-forecast (60 yr of data)", "task-b": "orbit-forecast-short (6 yr of data)"}
+}

@@ -1,0 +1,43 @@
+T=6.0: chi2 truth-planet=433.8  no-planet=450.5  (n=480)
+  0 m=0.0015 a=19.33 M=112.3 dchi2=   30.5 forecast max err=0.291
+  1 m=0.0011 a=17.67 M=  9.9 dchi2=    7.3 forecast max err=0.300
+  2 m=0.0030 a=13.76 M=109.2 dchi2=   10.3 forecast max err=0.419
+  3 m=0.0012 a= 8.31 M= 94.4 dchi2=  337.6 forecast max err=0.331
+  4 m=0.0030 a=10.29 M=346.2 dchi2=   82.9 forecast max err=0.459
+  5 m=0.0028 a=13.81 M=349.2 dchi2=   23.4 forecast max err=0.470
+  6 m=0.0015 a= 8.06 M=220.7 dchi2= 3165.8 forecast max err=3.409
+  7 m=0.0049 a= 7.03 M= 22.4 dchi2= 3348.9 forecast max err=9.288
+  8 m=0.0022 a=18.01 M=302.4 dchi2=    0.9 forecast max err=0.288
+  9 m=0.0015 a=13.40 M=295.1 dchi2=    3.9 forecast max err=0.162
+ 10 m=0.0024 a=17.13 M= 68.9 dchi2=   -1.0 forecast max err=0.254
+ 11 m=0.0004 a=18.05 M=169.9 dchi2=   18.8 forecast max err=0.273
+ 12 m=0.0007 a= 6.60 M=300.8 dchi2=  318.1 forecast max err=4.355
+ 13 m=0.0007 a= 9.41 M=346.9 dchi2=   63.2 forecast max err=0.669
+ 14 m=0.0005 a=13.01 M=212.2 dchi2=   10.3 forecast max err=0.317
+ 15 m=0.0003 a=15.59 M=318.8 dchi2=   22.5 forecast max err=0.308
+ 16 m=0.0023 a= 9.81 M=299.3 dchi2=  147.9 forecast max err=0.793
+ 17 m=0.0004 a=17.64 M=114.0 dchi2=   19.2 forecast max err=0.284
+ 18 m=0.0025 a= 8.91 M= 94.5 dchi2= 2411.1 forecast max err=0.322
+ 19 m=0.0011 a= 7.93 M=261.1 dchi2=   59.0 forecast max err=1.462
+ 20 m=0.0022 a=12.32 M=291.7 dchi2=  382.3 forecast max err=0.649
+ 21 m=0.0009 a=13.84 M= 87.6 dchi2=   45.5 forecast max err=0.308
+ 22 m=0.0007 a= 7.49 M=251.2 dchi2=  461.8 forecast max err=3.531
+ 23 m=0.0005 a=11.58 M=164.1 dchi2=   14.3 forecast max err=0.311
+ 24 m=0.0018 a=17.84 M=161.4 dchi2=   26.0 forecast max err=0.280
+ 25 m=0.0010 a= 7.98 M=113.1 dchi2=  134.9 forecast max err=1.099
+ 26 m=0.0008 a=14.29 M=284.8 dchi2=   -2.8 forecast max err=0.191
+ 27 m=0.0031 a=14.56 M=180.1 dchi2=   32.3 forecast max err=0.353
+ 28 m=0.0004 a=13.09 M=182.2 dchi2=   19.2 forecast max err=0.308
+ 29 m=0.0033 a=10.48 M= 53.7 dchi2=  360.7 forecast max err=0.721
+ 30 m=0.0057 a=11.92 M= 44.8 dchi2=  130.5 forecast max err=0.180
+ 31 m=0.0028 a= 9.04 M=302.8 dchi2=  305.6 forecast max err=1.483
+ 32 m=0.0010 a=19.66 M=187.7 dchi2=   19.4 forecast max err=0.288
+ 33 m=0.0008 a=11.84 M=355.8 dchi2=   97.0 forecast max err=0.448
+ 34 m=0.0031 a=11.36 M=137.3 dchi2=  126.8 forecast max err=0.235
+ 35 m=0.0014 a= 6.73 M=102.8 dchi2= 9586.0 forecast max err=3.551
+ 36 m=0.0030 a=12.48 M=  6.1 dchi2=    5.1 forecast max err=0.208
+ 37 m=0.0008 a=19.99 M=218.0 dchi2=   13.7 forecast max err=0.259
+ 38 m=0.0035 a=15.01 M=  9.5 dchi2=  107.9 forecast max err=0.278
+ 39 m=0.0012 a=11.52 M= 80.1 dchi2=   64.0 forecast max err=0.227
+
+consistent draws: 6/40; of those within 0.02 AU at all queries: 0; median max-err 0.231 AU; min 0.162

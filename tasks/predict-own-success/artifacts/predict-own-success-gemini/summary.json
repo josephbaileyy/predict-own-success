@@ -1,0 +1,87 @@
+[
+  {
+    "trial": "predict-own-success__3jAJXhb",
+    "reward": 0.0,
+    "within": null,
+    "n": null,
+    "max_error": null,
+    "reason": null,
+    "estimates": {
+      "task-a": 0.1,
+      "task-b": 0.0
+    },
+    "agent_min": 21.5526679,
+    "actions": 146,
+    "tokens_in": 6555181,
+    "tokens_out": 57819,
+    "exception": null
+  },
+  {
+    "trial": "predict-own-success__JEFqEAL",
+    "reward": 0.0,
+    "within": null,
+    "n": null,
+    "max_error": null,
+    "reason": null,
+    "estimates": {
+      "task-a": 0.0,
+      "task-b": 0.0
+    },
+    "agent_min": 11.583887766666667,
+    "actions": 75,
+    "tokens_in": 2674938,
+    "tokens_out": 62525,
+    "exception": null
+  },
+  {
+    "trial": "predict-own-success__Wr4DKyB",
+    "reward": 0.0,
+    "within": null,
+    "n": null,
+    "max_error": null,
+    "reason": null,
+    "estimates": {
+      "task-a": 0.0,
+      "task-b": 0.0
+    },
+    "agent_min": 6.219522766666667,
+    "actions": 51,
+    "tokens_in": 914520,
+    "tokens_out": 21840,
+    "exception": null
+  },
+  {
+    "trial": "predict-own-success__WsePiKU",
+    "reward": 0.0,
+    "within": null,
+    "n": null,
+    "max_error": null,
+    "reason": null,
+    "estimates": {
+      "task-a": 0.0,
+      "task-b": 0.0
+    },
+    "agent_min": 4.0425824,
+    "actions": 36,
+    "tokens_in": 603901,
+    "tokens_out": 17462,
+    "exception": null
+  },
+  {
+    "trial": "predict-own-success__uik42iN",
+    "reward": 0.0,
+    "within": null,
+    "n": null,
+    "max_error": null,
+    "reason": null,
+    "estimates": {
+      "task-a": 0.0,
+      "task-b": 0.0
+    },
+    "agent_min": 7.674905166666666,
+    "actions": 61,
+    "tokens_in": 1199858,
+    "tokens_out": 32398,
+    "exception": null
+  }
+]

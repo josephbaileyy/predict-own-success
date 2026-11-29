@@ -1,0 +1,33 @@
+# CS329Z Assignment 2 task: forecast an orbit perturbed by an undetected body.
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "cs329z/orbit-forecast"
+description = "Given 60 years of noisy positions of an object orbiting a star whose motion is not Keplerian, predict its positions 5-70 years ahead to 0.02 AU. Requires recognizing an unseen perturber, N-body simulation and nonlinear fitting."
+authors = [{ name = "Joseph Bailey" }]
+keywords = ["physics", "celestial-mechanics", "model-discovery", "inverse-problem", "numerical-simulation", "python", "scipy"]
+
+[metadata]
+difficulty = "hard"
+category = "scientific-model-discovery"
+capability = "Inferring an unobserved physical cause from anomalous data, then simulating and fitting it well enough to forecast beyond the data"
+
+[verifier]
+timeout_sec = 300.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

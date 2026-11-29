@@ -1,0 +1,111 @@
+{
+    "id": "e6e119cd-cf90-48a1-8498-23cd286e9102",
+    "task_name": "cs329z/orbit-forecast-short",
+    "trial_name": "orbit-forecast-short__AWTwoE2",
+    "trial_uri": "file://<repo>/tasks/orbit-forecast-short/artifacts/orbit-forecast-short-gemini/orbit-forecast-short__AWTwoE2",
+    "task_id": {
+        "path": "tasks/orbit-forecast-short"
+    },
+    "source": null,
+    "task_checksum": "a884e2ec84b65ce0f17a568ae783d3d9e2db810c29d62757acc9b5a40c793585",
+    "config": {
+        "task": {
+            "path": "tasks/orbit-forecast-short",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "orbit-forecast-short__AWTwoE2",
+        "trials_dir": "tasks/orbit-forecast-short/artifacts/orbit-forecast-short-gemini",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": null,
+            "import_path": "pinned_agent:MiniSweAgent",
+            "model_name": "openrouter/google/gemini-3.8-flash",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "b9694003-32fb-4d19-87c1-3f756f18e3ab"
+    },
+    "agent_info": {
+        "name": "mini-swe-agent",
+        "version": "2.4.6",
+        "model_info": {
+            "name": "google/gemini-3.8-flash",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 137846,
+        "n_cache_tokens": 94752,
+        "n_output_tokens": 10151,
+        "cost_usd": 0.0,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-11-19T19:16:38.407742Z",
+    "finished_at": "2026-11-19T19:19:57.931601Z",
+    "environment_setup": {
+        "started_at": "2026-11-19T19:16:38.451581Z",
+        "finished_at": "2026-11-19T19:16:49.348778Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-19T19:16:49.348975Z",
+        "finished_at": "2026-11-19T19:17:35.046860Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-19T19:17:35.138903Z",
+        "finished_at": "2026-11-19T19:19:37.837415Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-19T19:19:39.592198Z",
+        "finished_at": "2026-11-19T19:19:40.271262Z"
+    },
+    "step_results": null
+}

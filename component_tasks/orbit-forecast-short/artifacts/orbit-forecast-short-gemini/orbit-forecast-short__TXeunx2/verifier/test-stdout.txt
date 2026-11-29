@@ -1,0 +1,1 @@
+0/24 predictions within 0.02 AU; worst error 0.2729 AU, rms 0.1168 AU -> reward 0

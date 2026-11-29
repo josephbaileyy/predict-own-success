@@ -1,0 +1,17 @@
+{
+    "job_name": "orbit-forecast-short-gemini",
+    "jobs_dir": "tasks/orbit-forecast-short/artifacts",
+    "n_attempts": 5,
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "import_path": "pinned_agent:MiniSweAgent",
+            "model_name": "openrouter/google/gemini-3.8-flash"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks/orbit-forecast-short"
+        }
+    ]
+}

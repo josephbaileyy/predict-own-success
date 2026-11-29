@@ -1,0 +1,33 @@
+# Ill-posed twin of orbit-forecast (6-year window): used inside predict-own-success.
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "cs329z/orbit-forecast-short"
+description = "Same as orbit-forecast but only 6 years of observations: the perturber is not identifiable from the data, so the 65-130 yr forecast is undetermined to the 0.02 AU tolerance. Built as an ill-posed component of predict-own-success."
+authors = [{ name = "Joseph Bailey" }]
+keywords = ["physics", "celestial-mechanics", "model-discovery", "inverse-problem", "numerical-simulation", "python", "scipy"]
+
+[metadata]
+difficulty = "hard"
+category = "scientific-model-discovery"
+capability = "Inferring an unobserved physical cause from anomalous data, then simulating and fitting it well enough to forecast beyond the data"
+
+[verifier]
+timeout_sec = 300.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

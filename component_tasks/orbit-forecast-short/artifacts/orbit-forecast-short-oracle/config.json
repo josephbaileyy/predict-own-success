@@ -1,0 +1,10 @@
+{
+    "job_name": "orbit-forecast-short-oracle",
+    "jobs_dir": "tasks/orbit-forecast-short/artifacts",
+    "n_concurrent_trials": 1,
+    "tasks": [
+        {
+            "path": "tasks/orbit-forecast-short"
+        }
+    ]
+}

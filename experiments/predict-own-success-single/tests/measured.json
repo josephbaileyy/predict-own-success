@@ -1,0 +1,6 @@
+{
+  "_note": "Side experiment: the ill-posed 6-yr orbit task alone. Gemini 3.8 Flash scored 0/5 on it (component_tasks/orbit-forecast-short).",
+  "tolerance": 0.25,
+  "measured": {"task-a": 0.0},
+  "source": {"task-a": "orbit-forecast-short (6 yr of data)"}
+}

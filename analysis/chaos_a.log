@@ -1,0 +1,3 @@
+m=0.004 a=7.8: chi2/dof=0.982  sd(m)=5.04e-06 sd(a)=3.84e-04
+best-fit forecast max err 0.0101 AU
+posterior draws: fraction all-within-0.02: 0.87; median max-err 0.013; quartiles [0.008 0.015]

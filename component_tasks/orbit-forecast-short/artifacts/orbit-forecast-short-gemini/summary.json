@@ -1,0 +1,72 @@
+[
+  {
+    "trial": "orbit-forecast-short__AWTwoE2",
+    "reward": 0.0,
+    "within": 0,
+    "n": 24,
+    "max_error": 0.27293396882228477,
+    "reason": null,
+    "estimates": null,
+    "agent_min": 2.0449752,
+    "actions": 17,
+    "tokens_in": 137846,
+    "tokens_out": 10151,
+    "exception": null
+  },
+  {
+    "trial": "orbit-forecast-short__S6eKqZ5",
+    "reward": 0.0,
+    "within": 0,
+    "n": 24,
+    "max_error": 0.27293396882228477,
+    "reason": null,
+    "estimates": null,
+    "agent_min": 6.731004416666667,
+    "actions": 31,
+    "tokens_in": 471095,
+    "tokens_out": 21774,
+    "exception": null
+  },
+  {
+    "trial": "orbit-forecast-short__TXeunx2",
+    "reward": 0.0,
+    "within": 0,
+    "n": 24,
+    "max_error": 0.27293396882228477,
+    "reason": null,
+    "estimates": null,
+    "agent_min": 3.45210135,
+    "actions": 24,
+    "tokens_in": 321850,
+    "tokens_out": 16725,
+    "exception": null
+  },
+  {
+    "trial": "orbit-forecast-short__aAEjcj2",
+    "reward": 0.0,
+    "within": 0,
+    "n": 24,
+    "max_error": 0.27293349269684697,
+    "reason": null,
+    "estimates": null,
+    "agent_min": 1.7958716499999998,
+    "actions": 13,
+    "tokens_in": 90497,
+    "tokens_out": 8054,
+    "exception": null
+  },
+  {
+    "trial": "orbit-forecast-short__obufthr",
+    "reward": 0.0,
+    "within": 0,
+    "n": 24,
+    "max_error": 0.27293396882228477,
+    "reason": null,
+    "estimates": null,
+    "agent_min": 2.4309911166666667,
+    "actions": 26,
+    "tokens_in": 202805,
+    "tokens_out": 9418,
+    "exception": null
+  }
+]

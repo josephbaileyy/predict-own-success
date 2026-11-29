@@ -1,0 +1,33 @@
+# Side experiment for predict-own-success: overconfidence on a silently ill-posed task.
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "cs329z/predict-own-success-single"
+description = "Side experiment (not the submission): the agent estimates its own success rate on the ill-posed 6-year orbit task alone, without the 60-year twin that gave the trick away. Measured truth 0/5; tests overconfidence."
+authors = [{ name = "Joseph Bailey" }]
+keywords = ["self-assessment", "calibration", "ill-posed-problems", "identifiability", "celestial-mechanics", "python"]
+
+[metadata]
+difficulty = "hard"
+category = "metacognition"
+capability = "Judging which problems are solvable and how reliably: calibrated self-prediction, including detecting a problem whose data cannot determine the answer"
+
+[verifier]
+timeout_sec = 120.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

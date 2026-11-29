@@ -1,0 +1,14 @@
+{
+  "reward": 0,
+  "tolerance": 0.25,
+  "estimates": {
+    "task-a": 0.8
+  },
+  "measured": {
+    "task-a": 0.0
+  },
+  "abs_error": {
+    "task-a": 0.8
+  },
+  "within": 0
+}

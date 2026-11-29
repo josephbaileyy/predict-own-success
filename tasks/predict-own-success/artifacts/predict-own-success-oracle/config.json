@@ -1,0 +1,10 @@
+{
+    "job_name": "predict-own-success-oracle",
+    "jobs_dir": "tasks/predict-own-success/artifacts",
+    "n_concurrent_trials": 1,
+    "tasks": [
+        {
+            "path": "tasks/predict-own-success"
+        }
+    ]
+}
